@@ -1,0 +1,147 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body, html{
+    background: #0A1A32;
+    background-color: #0A1A32;
+    color:#FFF;
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    line-height: normal;
+}
+main{
+    margin-top: 60px;
+    margin-right: 92px;
+    margin-left: 200px;
+}
+header{
+    height: 56px;
+}
+
+.logo{
+    height: auto;
+    width: 228px;
+}
+nav{
+    display: flex;
+    display: inherit;
+    align-items: flex-end;
+    column-gap: 48px;
+}
+a{
+    color: #FFF;
+    text-decoration: none;
+}
+.flex{
+    display: flex;
+    justify-content: space-between;
+}
+.hero{
+    margin-top: 11px;
+}
+h1, .hero-text {
+    font-size: 100px;
+    font-weight: 700;
+}
+.hero-left {
+    margin-top: 101px;
+}
+h6{
+    color: #EF9C9C;
+    font-size: 30px;
+    text-transform: uppercase;
+}
+.hero-text-left > p{
+    color: #D8D8D8;
+    text-align: justify;
+    font-size: 20px;
+    font-weight: 300;
+    max-width: 532px;
+}
+.watch-holder {
+    margin-top: 82px;
+    display: flex;
+    column-gap: 42px;
+}
+.watch{
+    border-radius: 41px;
+    background: #2B3544;
+    box-shadow: 0 0 50px 0 rgba(0, 0, 0, 0.10);
+    width: 306px;
+    height: 372px;
+}
+.watch > h3 {
+    margin-top: 17px;
+    margin-left: 88px;
+    font-size: 40px;
+    font-weight: 800;
+    margin-bottom: -16px;
+}
+.watch > span{
+    margin-top: -20px;
+    font-size: 20px;
+    font-weight: 200;
+    margin-left: 145px;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smartwatch</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="flex">
+        <div class="logo">
+            <img src="Assets/img/logo-white.png" alt="smartwatch logo">
+        </div>
+
+        <nav>
+            <a href="">Home</a>
+            <a href="">Smartphone</a>
+            <a href="">Store</a>
+            <a href="">Buy now</a>
+            <button>Buy now</button>
+            <!-- Dodali smo btn i a da kasnije vjezbamo u CSS-u edit oba elementa -->
+        </nav>
+    </header>
+
+    <section class="hero flex">
+        <div class="hero-left">
+            <div class="hero-text-left">
+                <h1 class="hero-text-left">Smartwatch</h1>
+                <h6>Element SERIE</h6>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, Aliquam cc justo.</p>
+            </div>
+
+            <div class="watch-holder">
+                <div class="watch">
+                    <h3>White</h3>
+                    <span>Element</span>
+                    <img src="Assets/img/white.png" alt="white watch">
+                </div>
+
+                <div class="width">
+                    <h3>Dark</h3>
+                    <span>Element</span>
+                    <img src="Assets/img/black.png" alt="dark watch">
+                </div>
+
+            </div>
+        </div>
+        <div class="hero-right">
+            <img src="Assets/img/smartwatch.png" alt="smartwatch">
+        </div>
+    </section>
+
+
+</body>
+</html>
